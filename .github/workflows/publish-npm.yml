@@ -42,9 +42,9 @@ jobs:
       DRY_RUN: ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) || github.event.repository.private }}
       GH_TOKEN: ${{ github.token }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4.4.0
 
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4.4.0
         with:
           node-version: 24
           registry-url: https://registry.npmjs.org

@@ -60,7 +60,7 @@ jobs:
     # The npm install can wait up to 30 minutes for npm to serve the release.
     timeout-minutes: 60
     steps: &steps
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v4.4.0
         with:
           node-version: 24
 
